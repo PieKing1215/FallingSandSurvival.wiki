@@ -1,0 +1,40 @@
+# Controls
+All controls are subject to change.
+
+## Player
+W or Space - Jump/hover<br>
+A - Move left<br>
+S - Move right<br>
+D - Fall faster
+
+## Free camera 
+*Active when there's no player, doesn't work on the main menu*<br>
+
+W or Space - Move up<br>
+A - Move left<br>
+S - Move right<br>
+D - Move down
+
+## Tools
+*Currently the only way to give yourself another tool is through code modification, but I'm working on a new debug UI for this now.*<br>
+*The dev branch as of right now gives you a VACUUM (with the CHISEL graphic).*<br>
+*(note that all of these are subject to changes in name/usage or removal)*<br>
+<br>
+FLUID_CONTAINER - Hold the container in a sand/liquid to pick it up and hold left click to spill it out.<br>
+CHISEL - Left click a rigidbody to open the chisel UI, left click/drag to erase pixels in the rigidbody, ESC to apply the changes.<br>
+HAMMER - Makes a "crack" in solid materials. Aim towards a surface, hold left click, drag the mouse opposite of the direction you want it to go, and release.<br>
+VACUUM - Hold left click, and it'll suck up any material/rigidbody between the player and the mouse (the materials don't go anywhere right now).
+
+## Debug
+F1 - Toggle Debug UIs<br>
+NUMPAD_0 - Refresh world image<br>
+NUMPAD_1 - Recalculate world mesh<br>
+NUMPAD_2 - Tick world once<br>
+E - Explode at mouse position<br>
+C - Carve at mouse position (pixels in a square around the mouse turn into a rigidbody)<br>
+R - Place or "bake" all rigidbodies into the world<br>
+Ctrl + Space + Move mouse - Draw Material (select material by clicking it in the "Material Selector" debug UI)<br>
+Middle mouse + Move mouse - Erase Material<br>
+] - Increase draw size<br>
+[ - Decrease draw size<br>
+P - Toggle player (You *can* do this on the main menu, but I would recommend going into a world so you don't have the main menu UI)
