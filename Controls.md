@@ -19,8 +19,8 @@ D - Move down
 ALL ITEMS/RIGIDBODIES - Right click a rigidbody to pick it up. Right click again to drop it.<br>
 
 ### Tools
-*The dev branch as of right now gives you a VACUUM (with the CHISEL graphic).*<br>
-*Currently the only way to give yourself another tool is through code modification, but I'm working on a new debug UI for this now.*<br>
+*The dev branch as of right now gives you a VACUUM by default.*<br>
+*You can give yourself other items using the Debug Item UI.*<br>
 *(note that all of these are subject to changes in name/usage or removal)*<br>
 <br>
 HAMMER - Makes a "crack" in solid materials. Aim towards a surface, hold left click, drag the mouse opposite of the direction you want it to go, and release.<br>
