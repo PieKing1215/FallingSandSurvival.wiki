@@ -15,15 +15,19 @@ A - Move left<br>
 S - Move right<br>
 D - Move down
 
-## Tools
-*Currently the only way to give yourself another tool is through code modification, but I'm working on a new debug UI for this now.*<br>
+## Items
+ALL ITEMS/RIGIDBODIES - Right click a rigidbody to pick it up. Right click again to drop it.<br>
+
+### Tools
 *The dev branch as of right now gives you a VACUUM (with the CHISEL graphic).*<br>
+*Currently the only way to give yourself another tool is through code modification, but I'm working on a new debug UI for this now.*<br>
 *(note that all of these are subject to changes in name/usage or removal)*<br>
 <br>
+HAMMER - Makes a "crack" in solid materials. Aim towards a surface, hold left click, drag the mouse opposite of the direction you want it to go, and release.<br>
+VACUUM - Hold left click, and it'll suck up any material/rigidbody between the player and the mouse (the materials don't go anywhere right now).<br>
+### Old tools that don't work right now
 FLUID_CONTAINER - Hold the container in a sand/liquid to pick it up and hold left click to spill it out.<br>
 CHISEL - Left click a rigidbody to open the chisel UI, left click/drag to erase pixels in the rigidbody, ESC to apply the changes.<br>
-HAMMER - Makes a "crack" in solid materials. Aim towards a surface, hold left click, drag the mouse opposite of the direction you want it to go, and release.<br>
-VACUUM - Hold left click, and it'll suck up any material/rigidbody between the player and the mouse (the materials don't go anywhere right now).
 
 ## Debug
 F1 - Toggle Debug UIs<br>
