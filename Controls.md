@@ -27,7 +27,7 @@ HAMMER - Makes a "crack" in solid materials. Aim towards a surface, hold left cl
 VACUUM - Hold left click, and it'll suck up any material/rigidbody between the player and the mouse (the materials don't go anywhere right now).<br>
 ### Old tools that don't work right now
 FLUID_CONTAINER - Hold the container in a sand/liquid to pick it up and hold left click to spill it out.<br>
-CHISEL - Left click a rigidbody to open the chisel UI, left click/drag to erase pixels in the rigidbody, ESC to apply the changes.<br>
+~CHISEL - Left click a rigidbody to open the chisel UI, left click/drag to erase pixels in the rigidbody, ESC to apply the changes.~ (Functionality removed, see commit [b7b8aad](https://github.com/PieKing1215/FallingSandSurvival/commit/b7b8aad473e984045e7000db643f0c8707e0e90e))<br>
 
 ## Debug
 F1 - Toggle Debug UIs<br>
