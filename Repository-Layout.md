@@ -25,7 +25,7 @@ _(Note: there is no stable version right now so this branch has no code)_<br>
     |   conanfile.txt                   - Lets VS download & set up most of the libraries automatically using Conan
     |   FallingSandSurvival.vcxproj     - The sole project file in the VS solution
     |   steam_appid.txt                 - File so Steam knows what game this is
-    |   (The main code in many .h and .cpp files)
+    |   (The main code in many .hpp and .cpp files)
     |
     +---assets
     |   |   title.txt   - ASCII art that prints out in the console
