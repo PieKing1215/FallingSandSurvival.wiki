@@ -1,6 +1,9 @@
 # Controls
 All controls are subject to change.
 
+## Ingame
+ESC - Open ingame menu
+
 ## Player
 W or Space - Jump/hover<br>
 A - Move left<br>
@@ -30,7 +33,8 @@ FLUID_CONTAINER - Hold the container in a sand/liquid to pick it up and hold lef
 ~CHISEL - Left click a rigidbody to open the chisel UI, left click/drag to erase pixels in the rigidbody, ESC to apply the changes.~ (Functionality removed, see commit [b7b8aad](https://github.com/PieKing1215/FallingSandSurvival/commit/b7b8aad473e984045e7000db643f0c8707e0e90e))<br>
 
 ## Debug
-F1 - Toggle Debug UIs<br>
+F3 - Toggle stats overlay (shift+F3 for more)<br>
+F4 - Toggle Debug UIs<br>
 NUMPAD_0 - Refresh world image<br>
 NUMPAD_1 - Recalculate world mesh<br>
 NUMPAD_2 - Tick world once<br>
