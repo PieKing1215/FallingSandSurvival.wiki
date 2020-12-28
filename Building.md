@@ -8,6 +8,8 @@ If these steps don't work for you, please [open an issue](https://github.com/Pie
 ***
 
 ## Windows (Visual Studio 2019)
+<details>
+  <summary><i>(click to expand)</i></summary>
 Note: using Git Bash for Windows: https://gitforwindows.org/
 
 ### Setup
@@ -52,10 +54,13 @@ Right click the project and click "Build" to build the project (it should succee
 
 ### Run game
 Once the build succeeds, in the top toolbar click "Debug" -> "Start Debugging" (F5 by default) to run the program.
+</details>
 
 ***
 
 ## Windows (cmake)
+<details>
+  <summary><i>(click to expand)</i></summary>
 Note: using Git Bash for Windows: https://gitforwindows.org/
 ### Setup
 `sh setup.sh`<br>
@@ -70,10 +75,14 @@ Note: using Git Bash for Windows: https://gitforwindows.org/
 ### Post-build
 The exe should be located at `{repo root}/{PLATFORM}/{CONFIG}/FallingSandSurvival.exe` (for example, `{repo root}/x64/Release/FallingSandSurvival.exe`).<br>
 In order to run it, you will need to copy the `assets/`, `data/`, and `gamedir/` folders (found at `{repo root}/FallingSandSurvival/`) next to the exe, as well as the needed `.dlls`, which can be found at `{repo root}/FallingSandSurvival/lib/bin/{PLATFORM}/`
+</details>
 
 ***
 
 ## Linux (cmake)
+<details>
+  <summary><i>(click to expand)</i></summary>
+
 ### Setup
 `sh setup.sh`<br>
 ### Install extra system deps that conan can't install<br>See: https://github.com/bincrafters/community/projects/37
@@ -93,3 +102,4 @@ The binary file should be located at `{repo root}/build/FallingSandSurvival/Fall
 In order to run it, you will need to copy the `assets/`, `data/`, and `gamedir/` folders (found at `{repo root}/FallingSandSurvival/`) next to the binary.
 
 The binary is set up so it should automatically find the needed `.so` files in the dev environment, but if not they can be found at `{repo root}/FallingSandSurvival/lib/FMOD/lib/{PLATFORM}/` and `{repo root}/FallingSandSurvival/lib/FMOD_studio/lib/{PLATFORM}/`, and should be placed in a folder called "lib" next to the binary.
+</details>
