@@ -10,9 +10,29 @@ If these steps don't work for you, please [open an issue](https://github.com/Pie
 ## Windows (Visual Studio 2019)
 <details>
   <summary><i>(click to expand)</i></summary>
-Note: using Git Bash for Windows: https://gitforwindows.org/
+<br>
+
+For this guide, I'm using Git Bash for Windows: https://gitforwindows.org<br>
+You will need to run bash files so either use that or figure out some other way.
+
+You also need to install CMake in order for Conan to set up the libraries:<br>
+ https://cmake.org/download/<br>
+ **MAKE SURE TO CHECK "Add CMake to system path" IN THE INSTALLER**<br>
+ Also note that if you install CMake while Visual Studio is open, you have to restart Visual Studio for it to see CMake.
+
+You will also need Visual Studio (Community) 2019.<br>
+2017 should probably also work.
 
 ### Setup
+First, clone the repo:<br>
+`git clone https://github.com/PieKing1215/FallingSandSurvival.git`
+
+CD into the directory where it was cloned and switch to the branch that you want.<br>
+ Use 'dev' for the active development version.<br>
+ Use 'master' for the latest stable version (note: as of now, there is no stable version so you should use 'dev').<br>
+`cd FallingSandSurvival/`<br>
+`git checkout dev`
+
 Run the setup script, which will guide you through setting up the required and optional tools+libraries:<br>
 `sh setup.sh`<br>
 
@@ -61,7 +81,15 @@ Once the build succeeds, in the top toolbar click "Debug" -> "Start Debugging" (
 ## Windows (cmake)
 <details>
   <summary><i>(click to expand)</i></summary>
-Note: using Git Bash for Windows: https://gitforwindows.org/
+<br>
+
+For this guide, I'm using Git Bash for Windows: https://gitforwindows.org<br>
+You will need to run bash files so either use that or figure out some other way.
+
+You also need to install CMake in order for Conan to set up the libraries:<br>
+ https://cmake.org/download/<br>
+ **MAKE SURE TO CHECK "Add CMake to system path" IN THE INSTALLER**<br>
+
 ### Setup
 `sh setup.sh`<br>
 
@@ -85,7 +113,9 @@ In order to run it, you will need to copy the `assets/`, `data/`, and `gamedir/`
 
 ### Setup
 `sh setup.sh`<br>
-### Install extra system deps that conan can't install<br>See: https://github.com/bincrafters/community/projects/37
+### Install extra system deps that conan can't install
+(See: https://github.com/bincrafters/community/projects/37)
+
 `sudo apt-get install -y libgl-dev xorg-dev libx11-xcb-dev libxcb-render0-dev libxcb-render-util0-dev libxcb-xkb-dev libxcb-icccm4-dev libxcb-image0-dev libxcb-keysyms1-dev libxcb-randr0-dev libxcb-shape0-dev libxcb-sync-dev libxcb-xfixes0-dev libxcb-xinerama0-dev libjack-jackd2-0 libjack-jackd2-dev`
 
 ### Prepare build files
@@ -93,8 +123,8 @@ In order to run it, you will need to copy the `assets/`, `data/`, and `gamedir/`
 `cmake ..`<br>
 
 ### Run build
-`cmake --build . --config Release`
-### OR instead you can do this to have it run on 4 threads (or however many you want)
+`cmake --build . --config Release`<br>
+OR instead you can do this to have it run on 4 threads (or however many you want):<br>
 `cmake --build . --config Release -- -j 4`
 
 ### Post-build
