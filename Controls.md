@@ -2,6 +2,8 @@
 All controls are subject to change.
 
 ## Ingame
+*Active when not on the main menu*<br>
+
 ESC - Open ingame menu
 
 ## Player
