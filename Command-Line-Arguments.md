@@ -6,4 +6,6 @@ This page expands upon the message from "`FallingSandSurvival.exe --help`"
 --vsync              : Enable vsync
 --server             : Run dedicated server (does not function yet)
 --debug              : Enable debug mode (open debug UIs by default)
+--profiler           : Enable easy_profiler
+--profiler-dump      : Enable profiler dump to file on exit (under gamedir/profiler/***.prof)
 ```
