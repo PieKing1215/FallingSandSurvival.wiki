@@ -3,6 +3,8 @@
 This page is for people who want to build FallingSandSurvival from the source code themselves.<br>
 [Automatic builds for Windows x64 and Linux x64 can be found here.](https://github.com/PieKing1215/FallingSandSurvival/actions?query=workflow%3A%22AutoBuild+-+dev%22+branch%3Adev+is%3Asuccess)
 
+**WARNING: the build system seems to just break on its own over time, it's pretty likely it has broken since I last updated this.**
+
 If these steps don't work for you, please [open an issue](https://github.com/PieKing1215/FallingSandSurvival/issues/new?assignees=&labels=setup&template=setup-problem.md&title=).
 
 ***
